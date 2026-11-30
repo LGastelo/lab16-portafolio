@@ -12,19 +12,18 @@
 
     <!-- ✅ Open Graph — configurado en Lab 15 -->
     <meta property="og:title" content="Mi Portafolio Web">
-    <meta property="og:description" content="Proyectos de desarrollo web front-end con HTML, CSS y JavaScript.">
-    <meta property="og:image" content="images/hero.jpg">
+    
+    <meta property="og:description" content="Proyectos de desarrollo web front-end con HTML, CSS y JavaScript">
+    <meta property="og:image" content="https://lab16-portafolio.vercel.app/images/hero.webp">
     <meta property="og:url" content="https://lab16-portafolio.vercel.app/">
     <meta property="og:type" content="website">
 
     <link rel="stylesheet" href="styles.css">
 
-    <!-- ⚠️ LAB 16 — PASO 3:
-         Este script se carga sin "defer", lo que BLOQUEA el renderizado
-         visual de la página mientras el navegador lo descarga y ejecuta.
-         Solución: agregar el atributo defer →  <script src="app.js" defer> -->
-    <script src="app.js"></script>
+    <!-- Script optimizado con defer -->
+    <script src="app.js" defer></script>
 </head>
+
 <body>
 
     <!-- ══════════════════════════════════════════
